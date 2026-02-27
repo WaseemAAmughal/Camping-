@@ -1,12 +1,18 @@
 # CampTrip 2526
 
 ## Locatie
--Ardennen
+- Ardennen (diep in het bos)
 
 ## Materiaal
 - Tent
--Slaapzak
+- Slaapzak
+- Zakmes
+- Vuursteen
+- Soap-bar
 
 ## Activiteiten
 - Wandelen
--Kajakken
+- Kajakken
+- Jagen
+- Nachtelijke zoektocht
+- Overleven
