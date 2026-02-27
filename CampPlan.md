@@ -4,9 +4,13 @@
 -Ardennen
 
 ## Materiaal
-- Tent
--Slaapzak
+- Luxe Tent
+- BBQ
+- Koelkast
+- BoomBox
 
 ## Activiteiten
 - Wandelen
--Kajakken
+- Kajakken
+- Chillen bij een kampvuur
+- Apero-time
